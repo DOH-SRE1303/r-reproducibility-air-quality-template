@@ -1,0 +1,15 @@
+---
+title: "Air quality: monthly summary"
+format:
+  html:
+    embed-resources: true
+execute:
+  echo: false
+---
+
+This report is rendered by `main.R` after the analysis scripts create the summary table.
+
+```{r}
+monthly <- read.csv("results/monthly_summary.csv")
+print(monthly, row.names = FALSE)
+```
